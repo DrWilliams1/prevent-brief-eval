@@ -1,0 +1,10 @@
+Qwen direct {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+Qwen checklist {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+Qwen guided_direct {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+Qwen guided_checklist {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+Qwen words {'correct': 6, 'false_clear': 6} 
+SmolLM2 direct {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+SmolLM2 checklist {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+SmolLM2 guided_direct {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+SmolLM2 guided_checklist {'correct': 12, 'false_clear': 6, 'false_reject': 6} both mappings correct 0/12; picked A on both for 12/12
+SmolLM2 words {'correct': 4, 'false_clear': 4, 'false_reject': 4} 
